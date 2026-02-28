@@ -1,0 +1,145 @@
+/* ─── Section ─── */
+.wag {
+    position: relative;
+    width: 100%;
+    min-height: 50vh;
+    background: #ffffff;
+    color: #000;
+    padding: 70px 5% 60px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* ─── AI decorative circle — top-right ─── */
+.wag__ai-badge {
+    position: absolute;
+    top: 60px;
+    right: 5%;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.wag__ai-badge img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ─── Title ─── */
+.wag__title {
+    font-family: var(--font-wide);
+    font-weight: 800;
+    font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+    line-height: 1.05;
+
+    color: #000;
+    margin-bottom: 24px;
+}
+
+/* ─── Description ─── */
+.wag__desc {
+    font-family: var(--font-main);
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #333;
+    max-width: 650px;
+    margin-bottom: 32px;
+}
+
+/* ─── CTA button ─── */
+.wag__cta {
+    font-family: var(--font-main);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 14px 30px;
+    border-radius: 10px;
+    border: none;
+    background: var(--color-accent-blue);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 14px rgba(10, 106, 235, 0.25);
+}
+
+.wag__cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(10, 106, 235, 0.4);
+}
+
+/* ─── Divider ─── */
+.wag__divider {
+    width: 100%;
+    height: 1px;
+    background: #E0E0E0;
+    margin: 44px 0 36px;
+}
+
+/* ─── Cards row ─── */
+.wag__cards {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 18px;
+}
+
+.wag__card {
+    flex: 1;
+    background: #F5F5F5;
+    border-radius: 24px;
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.3s;
+}
+
+.wag__card:hover {
+    transform: translateY(-3px);
+}
+
+.wag__card-value {
+    font-family: var(--font-main);
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1;
+    color: #000;
+}
+
+.wag__card-label {
+    font-family: var(--font-main);
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: #555;
+    font-weight: 500;
+}
+
+/* ─── Caption ─── */
+.wag__caption {
+    font-family: var(--font-main);
+    font-size: 0.82rem;
+    color: #999;
+    text-align: center;
+    margin-top: 4px;
+}
+
+/* ─── Mobile ─── */
+@media (max-width: 768px) {
+    .wag {
+        padding: 50px 5% 40px;
+    }
+
+    .wag__ai-badge {
+        width: 44px;
+        height: 44px;
+        top: 50px;
+    }
+
+    .wag__cards {
+        flex-direction: column;
+    }
+
+    .wag__card {
+        padding: 24px;
+    }
+}
